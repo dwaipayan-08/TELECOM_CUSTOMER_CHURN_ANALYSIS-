@@ -132,60 +132,6 @@ performance in the supplied comparison. For example, the Logistic
 Regression F1-score changed from 0.6162 without cluster labels to 0.6146
 with cluster labels.
 
-## Repository Contents
-
-Expected project folder structure:
-
-``` text
-Telecom-Customer-Churn-Analysis/
-├── README.md
-├── Telecom_Customer_Churn_Analysis.ipynb
-└── Telecom_Customer_Churn_Analysis_Report.docx
-```
-
-If you add screenshots or exported charts, you can place them in a
-separate `outputs/` folder and update this README with their filenames.
-
-## How to Run
-
-### Option 1: Google Colab
-
-1.  Download or clone this repository.
-2.  Open `Telecom_Customer_Churn_Analysis.ipynb` in Google Colab.
-3.  Run the notebook cells in order.
-4.  If the notebook asks for a dataset file, download the CSV from the
-    dataset link above and upload it to the Colab session, or update the
-    notebook's data-loading cell to use the raw CSV URL.
-
-### Option 2: Run locally
-
-1.  Install Python 3.
-
-2.  Clone the repository:
-
-    ``` bash
-    git clone https://github.com/YOUR-USERNAME/Telecom-Customer-Churn-Analysis.git
-    cd Telecom-Customer-Churn-Analysis
-    ```
-
-3.  Install the libraries used by the notebook:
-
-    ``` bash
-    pip install pandas numpy matplotlib seaborn scikit-learn imbalanced-learn scipy
-    ```
-
-4.  Open the notebook using Jupyter:
-
-    ``` bash
-    jupyter notebook
-    ```
-
-    Then open `Telecom_Customer_Churn_Analysis.ipynb` and run the cells
-    in order.
-
-> Replace `YOUR-USERNAME` in the clone URL with your GitHub username.
-> Depending on the exact notebook imports, you may need to install
-> additional packages.
 
 ## Business Takeaways
 
@@ -232,7 +178,7 @@ not guarantees that a particular intervention will prevent churn.
 
 ## Author
 
-**Your Name**\
+**Dwaipayan Ghosh**\
 Add your name, course, institution, or contact details here if you want
 them displayed publicly.
 
