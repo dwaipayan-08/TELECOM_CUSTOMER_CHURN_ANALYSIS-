@@ -179,8 +179,7 @@ not guarantees that a particular intervention will prevent churn.
 ## Author
 
 **Dwaipayan Ghosh**\
-Add your name, course, institution, or contact details here if you want
-them displayed publicly.
+
 
 ------------------------------------------------------------------------
 
